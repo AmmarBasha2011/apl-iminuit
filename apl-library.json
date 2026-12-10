@@ -3,7 +3,7 @@
  "package": "iminuit",
  "version": "1.0.0",
  "title": "مكتبة iminuit للغة APL",
- "description": "مكتبة iminuit للغة APL. كلمات عربية للغة APL تلف حزمة iminuit.",
+ "description": "تحسين الدوال الإحصائية بـ MINUIT2 بأسماء عربية: تنسيق الأرقام وحدود القيم.",
  "entry": "iminuit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
